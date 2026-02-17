@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Digital Humanities - Linguistics</title>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Digital Humanities in Linguistics!</h1>
+    </header>
+    
+    <nav>
+        <button onclick="showHome()">Home</button>
+        <button onclick="loadMarkdown('digital-technologies-linguistics.md', 'Assignment 1')">Digital Technologies</button>
+        <button onclick="loadMarkdown('apis-github-collaboration-linguistics.md', 'Assignment 2')">APIs & GitHub</button>
+        <button onclick="loadMarkdown('digital-humanities-reflection.md', 'Assignment 3')">Critical Reflections</button>
+        <button onclick="loadMarkdown('final-exam-combined-paper.md', 'Final Paper')">Final Paper</button>
+        <button onclick="showAbout()">About</button>
+    </nav>
+    
+    <main id="content">
+        <section>
+            <h2>What is Digital Humanities in Linguistics?</h2>
+            <p>
+                Digital Humanities in Linguistics integrates traditional linguistic research with computational 
+                methods, data science, and digital technologies. This interdisciplinary field uses tools like 
+                corpus analysis software, natural language processing, and machine learning to study language 
+                at unprecedented scales.
+            </p>
+            <p>
+                Digital approaches enable linguists to analyze billions of words, track language change in 
+                real-time, study endangered languages through digital archives, and develop language 
+                technologies that impact millions of users worldwide.
+            </p>
+        </section>
+        
+        <section>
+            <h2 class="important">Why learn Digital Humanities?</h2>
+            <ul>
+                <li>Digital tools give you the power to analyze massive amounts of linguistic data.</li>
+                <li class="important">Learning digital methods enhances traditional linguistic research skills.</li>
+                <li>Knowledge of digital humanities opens doors to careers in academia, language technology, 
+                    and computational linguistics.</li>
+                <li>You can contribute to language documentation, preservation, and revitalization efforts.</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2>My Assignments</h2>
+            <p>This portfolio contains four major assignments exploring digital transformation in linguistics:</p>
+            <ol>
+                <li><strong>Digital Technologies:</strong> Current and emerging technologies in linguistic research</li>
+                <li><strong>APIs & GitHub:</strong> How APIs and open-source collaboration enable research</li>
+                <li><strong>Critical Reflections:</strong> AI, digital security, and cross-disciplinary communication</li>
+                <li><strong>Final Paper:</strong> Comprehensive synthesis of all topics (12-15 pages)</li>
+            </ol>
+            <p>Click the buttons above to view each assignment.</p>
+        </section>
+        
+        <section>
+            <h2>Linguistics Visualized</h2>
+            <img id="doodle" src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&h=400&fit=crop" 
+                 alt="Digital Learning and Linguistics">
+        </section>
+        
+        <section>
+            <h2>Weather Information</h2>
+            <p id="weather-info">Loading Copenhagen weather...</p>
+        </section>
+        
+        <section>
+            <h2>Key References</h2>
+            <ol>
+                <li><a href="https://www.linguisticsociety.org/" target="_blank">Linguistic Society of America</a></li>
+                <li><a href="https://aclanthology.org/" target="_blank">ACL Anthology (Computational Linguistics)</a></li>
+                <li><a href="https://www.nltk.org/" target="_blank">Natural Language Toolkit (NLTK)</a></li>
+                <li><a href="https://github.com/" target="_blank">GitHub - Open Source Collaboration</a></li>
+            </ol>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2026 Digital Humanities- Department of Linguistics</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
