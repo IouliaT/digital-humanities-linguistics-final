@@ -154,7 +154,7 @@ function showAbout() {
                 This website represents my first step into the digital world and an exploration of the 
                 possibilities that technology offers us in advancing our knowledge across every field. 
                 As a linguist, my goal is to actively contribute to the digitization of a traditionally 
-                theoretical discipline — bridging the gap between classical linguistic inquiry and the 
+                theoretical discipline, bridging the gap between classical linguistic inquiry and the 
                 computational tools that are reshaping how we study language today.
             </p>
             <p>
